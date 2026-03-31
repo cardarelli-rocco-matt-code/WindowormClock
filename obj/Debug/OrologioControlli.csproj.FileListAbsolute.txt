@@ -1,0 +1,11 @@
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\bin\Debug\OrologioControlli.exe.config
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\bin\Debug\OrologioControlli.exe
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\bin\Debug\OrologioControlli.pdb
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.csproj.AssemblyReference.cache
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.Form1.resources
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.Properties.Resources.resources
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.csproj.GenerateResource.cache
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.csproj.CoreCompileInputs.cache
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.exe
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.pdb
+C:\Users\cardarelli.23173\source\repos\OrologioControlli\obj\Debug\OrologioControlli.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrologioControlli", "OrologioControlli.csproj", "{562570D7-AA57-4E2A-A4F1-E6246E2AD983}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{562570D7-AA57-4E2A-A4F1-E6246E2AD983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{562570D7-AA57-4E2A-A4F1-E6246E2AD983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{562570D7-AA57-4E2A-A4F1-E6246E2AD983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{562570D7-AA57-4E2A-A4F1-E6246E2AD983}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E3AC918-F083-4C15-BF91-A54F2701DBA9}
+	EndGlobalSection
+EndGlobal
